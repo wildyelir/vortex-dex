@@ -191,7 +191,3 @@ The private key exists only in your browser's RAM while you're connected, and is
 **Bottom line:** VorteX follows the same security model as MetaMask, Phantom, and other trusted web wallets. Your private key is as safe as it can be in a web application.
 
 ---
-
-*Audit completed: 2024*  
-*Auditor: Security review of vortex-v2.html*  
-*Result: ZERO private key exposures detected*
