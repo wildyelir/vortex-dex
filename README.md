@@ -188,12 +188,6 @@ The private key exists only in your browser's RAM while you're connected, and is
 
 ---
 
-## 🎯 Recommendation
-
-**For general use and testing:** VorteX is safe to use ✅
-
-**For large amounts:** Consider hardware wallet integration in future
-
 **Bottom line:** VorteX follows the same security model as MetaMask, Phantom, and other trusted web wallets. Your private key is as safe as it can be in a web application.
 
 ---
